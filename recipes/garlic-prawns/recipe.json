@@ -1,0 +1,26 @@
+{
+  "title": "Garlic prawns",
+  "original": "Gambas al ajillo", "originalLang": "es",
+  "intro": "Prawns in garlic and chilli oil, with bread to mop it up.",
+  "added": "2026-12-28",
+  "minutes": 15,
+  "servings": 2,
+  "tags": ["Seafood", "Spanish", "Quick"],
+  "look": { "cloth": "tiles", "color": "#1f58b5", "thread": "#eef4ff", "accent": "#1b4a9b" },
+  "ingredients": [
+    { "id": "prawns", "name": "Raw peeled prawns", "short": "Prawns", "qty": 300, "unit": "g", "note": "If they’re frozen, thaw them first", "no": "Rå, skrelte reker", "noNote": "Hvis de er frosne, tin dem først" },
+    { "id": "garlic", "name": "Garlic, thinly sliced", "short": "Garlic", "qty": 5, "unit": "clove", "no": "Hvitløk, i tynne skiver" },
+    { "id": "oil", "name": "Extra virgin olive oil", "short": "Oil", "qty": 6, "unit": "tbsp", "no": "Extra virgin olivenolje" },
+    { "id": "chilli", "name": "Fresh chilli", "many": "Fresh chillies", "short": "Chilli", "qty": 1, "note": "Or half a teaspoon of chilli flakes", "no": "Fersk chili", "noNote": "Eller en halv teskje chiliflak" },
+    { "id": "parsley", "name": "Chopped parsley", "short": "Parsley", "qty": 2, "unit": "tbsp", "no": "Hakket persille" },
+    { "id": "salt", "name": "Salt", "qty": 0.5, "unit": "tsp", "no": "Salt" },
+    { "id": "bread", "name": "Crusty bread", "short": "Bread", "qty": 4, "unit": "slice", "note": "For dipping in the oil", "no": "Sprøtt brød", "noNote": "Til å dyppe i oljen" },
+    { "id": "lemon", "name": "Lemon, in wedges", "many": "Lemons, in wedges", "short": "Lemon", "qty": 1, "optional": true, "no": "Sitron, i båter" }
+  ],
+  "steps": [
+    { "title": "Dry and salt", "text": "Pat the prawns completely dry with kitchen paper and salt them.", "uses": ["prawns", "salt"] },
+    { "title": "Flavour the oil", "text": "Warm the oil in a frying pan over medium-low heat. Add the garlic and the chilli and let them cook slowly.", "uses": ["oil", "garlic", "chilli"], "cue": "The garlic smells good and is barely golden, never burnt.", "timer": 2, "timerLabel": "Flavouring the oil" },
+    { "title": "Cook the prawns", "text": "Turn up to medium-high, add the prawns and flip them once. Don’t overdo it: they turn tough quickly.", "uses": ["prawns"], "cue": "Pink all over and curled into a C.", "timer": 2.5, "timerLabel": "Cooking the prawns" },
+    { "title": "Serve", "text": "Scatter over the parsley and bring the pan to the table, with bread for dipping and lemon on the side.", "uses": ["parsley", "bread", "lemon"], "cue": "The garlic oil is the best part, so use up all the bread." }
+  ]
+}

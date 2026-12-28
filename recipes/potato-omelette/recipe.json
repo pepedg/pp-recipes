@@ -1,0 +1,24 @@
+{
+  "title": "Spanish potato omelette",
+  "original": "Tortilla de patatas", "originalLang": "es",
+  "intro": "Soft in the middle. A good home for leftover roast potatoes.",
+  "added": "2026-12-28",
+  "minutes": 60,
+  "servings": 2,
+  "tags": ["Eggs", "Spanish", "Vegetarian"],
+  "look": { "cloth": "dots", "color": "#c2306f", "thread": "#fff1f6", "accent": "#a3205a" },
+  "ingredients": [
+    { "id": "potatoes", "name": "Potatoes, peeled and thinly sliced", "short": "Potatoes", "qty": 500, "unit": "g", "note": "With leftover roast potatoes, skip the frying", "no": "Poteter, skrelt og i tynne skiver", "noNote": "Med rester av ovnsbakte poteter kan du hoppe over stekingen" },
+    { "id": "eggs", "name": "Egg", "many": "Eggs", "short": "Eggs", "qty": 6, "no": "Egg" },
+    { "id": "onion", "name": "Onion, thinly sliced", "many": "Onions, thinly sliced", "short": "Onion", "qty": 1, "no": "Løk, i tynne strimler" },
+    { "id": "oil", "name": "Olive oil for frying", "short": "Oil", "qty": 120, "unit": "ml", "note": "Strain it afterwards and keep it for the next omelette", "no": "Olivenolje til steking", "noNote": "Sil den etterpå og spar den til neste tortilla" },
+    { "id": "salt", "name": "Salt", "qty": 1, "unit": "tsp", "no": "Salt" }
+  ],
+  "steps": [
+    { "title": "Cook the potatoes and onion", "text": "Heat the oil in a 24 cm non-stick pan over medium-low heat. Add the potatoes and onion with half the salt and cook them slowly, turning often, without browning.", "uses": ["oil", "potatoes", "onion", "salt"], "cue": "The potatoes are tender and break when you press them." },
+    { "title": "Mix with the egg", "text": "Beat the eggs with the rest of the salt. Drain the potatoes, keeping the oil, and fold them into the egg. Leave to rest.", "uses": ["eggs", "salt", "potatoes"], "timer": 5, "timerLabel": "Resting the mixture" },
+    { "title": "Set the first side", "text": "Heat a spoonful of the oil you kept in the pan over medium heat. Pour in the mixture and move the pan as it cooks so it doesn’t stick.", "uses": ["oil"], "cue": "The edges are set and the base is golden.", "timer": 4, "timerLabel": "First side" },
+    { "title": "Flip it", "text": "Cover the pan with a large plate, turn the omelette out onto it and slide it back in. Cook the other side.", "cue": "Golden outside and still soft in the centre.", "timer": 2.5, "timerLabel": "Second side" },
+    { "title": "Rest and serve", "text": "Move it to a plate and let it rest. Serve warm or at room temperature, with a tomato and cucumber salad.", "timer": 5, "timerLabel": "Final rest" }
+  ]
+}
