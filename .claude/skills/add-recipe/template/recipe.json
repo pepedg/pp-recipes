@@ -1,0 +1,19 @@
+{
+  "title": "TODO name in English",
+  "original": "TODO name in its own language, or remove this and the next line",
+  "originalLang": "es",
+  "intro": "TODO one sentence: what makes it good",
+  "added": "TODO date, such as 2026-12-28",
+  "minutes": 30,
+  "servings": 2,
+  "tags": ["TODO"],
+  "source": { "name": "TODO site or @account on Instagram; remove for the owner's own recipe", "url": "https://TODO" },
+  "look": { "cloth": "gingham", "color": "#2f6b4f", "thread": "#ffffff", "accent": "#23583f" },
+  "ingredients": [
+    { "id": "garlic", "name": "Garlic, thinly sliced", "short": "Garlic", "qty": 2, "unit": "clove", "note": "TODO or remove both notes", "no": "Hvitløk, i tynne skiver", "noNote": "TODO" },
+    { "id": "salt", "name": "Salt", "loose": "to taste", "no": "Salt" }
+  ],
+  "steps": [
+    { "title": "TODO short verb phrase", "text": "TODO what to do", "uses": ["garlic", "salt"], "cue": "TODO how it looks when it's ready", "timer": 2.5, "timerLabel": "TODO" }
+  ]
+}

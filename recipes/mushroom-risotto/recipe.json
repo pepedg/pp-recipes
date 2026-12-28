@@ -1,0 +1,38 @@
+{
+  "title": "Mushroom risotto",
+  "intro": "Creamy, with the mushrooms browned on their own so they keep their bite.",
+  "added": "2026-12-28",
+  "minutes": 40,
+  "servings": 2,
+  "tags": ["Rice", "Italian"],
+  "look": { "cloth": "windowpane", "color": "#2f6b4f", "thread": "#cfe3c8", "accent": "#23583f" },
+  "ingredients": [
+    { "id": "rice", "name": "Arborio or carnaroli rice", "short": "Rice", "qty": 170, "unit": "g", "note": "Don’t rinse it: the starch makes it creamy", "no": "Arborio- eller carnaroliris", "noNote": "Ikke vask den: stivelsen gir kremet konsistens" },
+    { "id": "stock", "name": "Vegetable or chicken stock", "short": "Stock", "qty": 550, "unit": "ml", "note": "Hot. Have a little more ready in case the rice asks for it", "no": "Grønnsaks- eller kyllingkraft", "noNote": "Varm. Ha litt ekstra klart hvis risen trenger mer" },
+    { "id": "shallot", "name": "Small shallot", "many": "Small shallots", "short": "Shallots", "qty": 2, "note": "Or half a small onion, finely chopped", "no": "Små sjalottløk", "noNote": "Eller en halv liten løk, finhakket" },
+    { "id": "garlic", "name": "Garlic", "qty": 2, "unit": "clove", "no": "Hvitløk" },
+    { "id": "oil", "name": "Extra virgin olive oil", "short": "Oil", "qty": 2, "unit": "tbsp", "note": "Half for the mushrooms, half for the shallots", "no": "Extra virgin olivenolje", "noNote": "Halvparten til soppen, resten til løken" },
+    { "id": "butter", "name": "Butter for the shallots", "short": "Butter", "qty": 10, "unit": "g", "no": "Smør til løken" },
+    { "id": "wine", "name": "Dry white wine", "short": "Wine", "qty": 100, "unit": "ml", "note": "No wine? Use a little more stock and a few drops of lemon at the end", "no": "Tørr hvitvin", "noNote": "Uten vin: litt mer kraft og noen dråper sitron til slutt" },
+    { "id": "mushrooms", "name": "Fresh mushrooms", "short": "Mushrooms", "qty": 280, "unit": "g", "note": "Button, cremini, shiitake or oyster; a mix is best", "no": "Fersk sopp", "noNote": "Champignon, cremini, shiitake eller østerssopp; gjerne blandet" },
+    { "id": "parmesan", "name": "Parmesan, finely grated", "short": "Parmesan", "qty": 35, "unit": "g", "no": "Fint revet parmesan" },
+    { "id": "cold-butter", "name": "Cold butter to finish", "short": "Cold butter", "qty": 20, "unit": "g", "note": "Diced", "no": "Kaldt smør til slutt", "noNote": "I terninger" },
+    { "id": "seasoning", "name": "Salt and black pepper", "short": "Salt and pepper", "loose": "to taste", "no": "Salt og svart pepper" },
+    { "id": "dried-mushrooms", "name": "Dried mushrooms, such as porcini", "short": "Dried mushrooms", "qty": 10, "unit": "g", "optional": true, "note": "They add a lot of flavour. Strain the soaking water into the stock", "no": "Tørket sopp, for eksempel steinsopp", "noNote": "Gir mye smak. Sil bløtleggingsvannet og ha det i kraften" },
+    { "id": "herbs", "name": "Fresh thyme and parsley", "short": "Thyme and parsley", "loose": "to taste", "optional": true, "no": "Frisk timian og persille" },
+    { "id": "acid", "name": "Lemon or sherry vinegar", "loose": "a few drops", "optional": true, "note": "Brightens the dish at the end", "no": "Sitron eller sherryeddik", "noNote": "Gir friskhet på slutten" }
+  ],
+  "steps": [
+    { "title": "Soak the dried mushrooms", "optional": true, "text": "Pour over just enough hot water to cover the dried mushrooms and leave them to soften. Drain and chop them finely, then strain the soaking water through a filter or kitchen paper.", "uses": ["dried-mushrooms"], "cue": "Not using dried mushrooms? Go straight to the next step.", "timer": 20, "timerLabel": "Soaking the mushrooms" },
+    { "title": "Heat the stock", "text": "Warm it in a small pan over the lowest heat and keep it hot until the end. If you soaked dried mushrooms, add the strained water. Cold stock stops the rice from cooking.", "uses": ["stock"], "cue": "It steams but doesn’t boil hard." },
+    { "title": "Prepare the vegetables", "text": "Wipe the mushrooms with a damp cloth or a brush instead of soaking them, and cut them into thick slices. Finely chop the shallots and the garlic.", "uses": ["mushrooms", "shallot", "garlic"] },
+    { "title": "Brown the mushrooms", "text": "Heat half the oil in a large frying pan over high heat. Fry the mushrooms in batches, without crowding, and stir them as little as you can. Salt them only once they’re golden. Set aside on a plate with the thyme.", "uses": ["mushrooms", "oil", "herbs"], "cue": "The edges are golden and there’s no water left in the pan." },
+    { "title": "Soften the shallots", "text": "Melt the butter with the rest of the oil in a wide pot over medium-low heat. Cook the shallots with a pinch of salt without letting them colour. Add the garlic for the last minute.", "uses": ["butter", "oil", "shallot", "garlic"], "cue": "The shallots are see-through and soft, not browned." },
+    { "title": "Toast the rice", "text": "Turn up to medium heat, add the unrinsed rice and stir until every grain is coated in fat.", "uses": ["rice"], "cue": "The grains are translucent outside with a white centre.", "timer": 2, "timerLabel": "Toasting the rice" },
+    { "title": "Add the wine", "text": "Pour in the wine and stir until the rice has taken it all up.", "uses": ["wine"], "cue": "The smell of alcohol is gone and the pot is almost dry." },
+    { "title": "Cook with the stock", "text": "Add the hot stock a ladle at a time, waiting until the last one is almost absorbed. Stir often and keep it at a gentle simmer.", "uses": ["stock"], "cue": "The rice still has bite and sits in a thick cream.", "timer": 12, "timerLabel": "Cooking with the stock" },
+    { "title": "Add the mushrooms", "text": "Stir in the browned mushrooms and keep adding stock by the ladle. If the stock runs out early, use hot water. Taste a grain when the time is up.", "uses": ["mushrooms", "stock"], "cue": "The rice is al dente and still loose.", "timer": 5, "timerLabel": "Finishing the rice" },
+    { "title": "Beat in butter and cheese", "text": "Take the pot off the heat. Add the cold butter and the parmesan and stir hard for half a minute. Cover and leave to rest.", "uses": ["cold-butter", "parmesan"], "cue": "Creamy and flowing: tilt the pot and the rice slides slowly.", "timer": 2, "timerLabel": "Resting, covered" },
+    { "title": "Season and serve", "text": "Taste and adjust the salt. A squeeze of lemon or a few drops of sherry vinegar balances the fat. Serve at once on warm plates, with freshly ground pepper and parsley.", "uses": ["seasoning", "acid", "herbs"], "cue": "Too thick? Loosen it with a ladle of hot stock." }
+  ]
+}

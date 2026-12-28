@@ -1,0 +1,28 @@
+{
+  "title": "Lemon roast chicken thighs with potatoes",
+  "intro": "One tray: golden skin, juicy potatoes and plenty of lemon.",
+  "added": "2026-12-28",
+  "minutes": 90,
+  "servings": 2,
+  "tags": ["Oven", "Chicken", "One tray"],
+  "look": { "cloth": "stripes", "color": "#f4b81f", "thread": "#fffaf0", "accent": "#865000" },
+  "ingredients": [
+    { "id": "thighs", "name": "Chicken thighs, bone in and skin on", "short": "Chicken thighs", "qty": 6, "no": "Kyllinglår med ben og skinn" },
+    { "id": "potatoes", "name": "Potatoes, in chunks", "short": "Potatoes", "qty": 800, "unit": "g", "note": "Save any leftovers for a potato omelette", "no": "Poteter, i biter", "noNote": "Spar restene til en tortilla" },
+    { "id": "lemon", "name": "Lemon", "many": "Lemons", "qty": 1, "note": "Zest and juice; have extra wedges for serving", "no": "Sitron", "noNote": "Skall og saft; ha ekstra båter til servering" },
+    { "id": "garlic", "name": "Garlic, lightly crushed", "short": "Garlic", "qty": 4, "unit": "clove", "no": "Hvitløk, lett knust" },
+    { "id": "oil", "name": "Extra virgin olive oil", "short": "Oil", "qty": 3, "unit": "tbsp", "no": "Extra virgin olivenolje" },
+    { "id": "paprika", "name": "Smoked paprika", "short": "Paprika", "qty": 1, "unit": "tsp", "no": "Røkt paprikapulver" },
+    { "id": "oregano", "name": "Dried oregano or thyme", "short": "Oregano", "qty": 1, "unit": "tsp", "no": "Tørket oregano eller timian" },
+    { "id": "salt", "name": "Salt", "qty": 1, "unit": "tsp", "no": "Salt" },
+    { "id": "pepper", "name": "Black pepper", "short": "Pepper", "qty": 0.5, "unit": "tsp", "no": "Svart pepper" }
+  ],
+  "steps": [
+    { "title": "Heat the oven", "text": "Set the oven to 200 °C, or 180 °C with the fan on." },
+    { "title": "Season everything", "text": "In a large bowl, mix the chicken, potatoes, garlic, oil, paprika, oregano, salt and pepper with the zest and juice of the lemon. Rub the seasoning well into the skin.", "uses": ["thighs", "potatoes", "garlic", "oil", "paprika", "oregano", "salt", "pepper", "lemon"] },
+    { "title": "Fill the tray", "text": "Spread it all out in one layer on a large baking tray, the chicken skin side up and the potatoes around it. If it’s tight, use two trays.", "cue": "Nothing is piled up. Crowded food steams instead of browning." },
+    { "title": "Roast, part one", "text": "Roast without opening the door.", "timer": 30, "timerLabel": "Roasting, part one" },
+    { "title": "Turn and finish", "text": "Turn the potatoes and spoon the juices from the tray over them. Put it back in until the skin is well browned.", "cue": "The skin is golden and the thickest part of the thigh reaches 75 °C.", "timer": 35, "timerLabel": "Roasting, part two" },
+    { "title": "Rest and serve", "text": "Let it rest out of the oven, then serve with lemon wedges. Keep any leftover potatoes for a potato omelette.", "uses": ["lemon"], "timer": 5, "timerLabel": "Resting the chicken" }
+  ]
+}
